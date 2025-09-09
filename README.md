@@ -29,6 +29,8 @@ The project demonstrates my ability to work with raw data, clean it, and extract
 - Applied formulas and pivot tables to answer key business questions.  
 - Created visualizations to highlight trends and patterns.  
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f7216c18-2215-41df-8d07-5092a9838e8a" />
+
 ---
 
 ## 🚀 How to Use
